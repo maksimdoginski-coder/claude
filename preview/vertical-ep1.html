@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Один человек на Земле — Серия 1</title>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@700;800;900&display=swap" rel="stylesheet">
+<style>
+  html,body{margin:0;padding:0;background:#000}
+  .frame{position:relative;width:720px;height:1280px;overflow:hidden;font-family:Roboto,sans-serif;background:#120f17}
+  svg{position:absolute;inset:0}
+  .abs{position:absolute;left:0;right:0;display:flex;justify-content:center}
+  .ribbon{top:96px}
+  .ribbon span{display:inline-block;transform:rotate(-4deg);background:#c8373f;color:#fff;font-weight:800;font-size:33px;
+      padding:8px 22px 10px;border-radius:6px;letter-spacing:.5px;box-shadow:0 6px 18px rgba(0,0,0,.5)}
+  .title{top:168px;font-weight:900;font-size:150px;line-height:1;color:#dcb465;letter-spacing:-1px;
+      text-shadow:0 0 18px rgba(255,190,90,.55),0 0 50px rgba(255,170,60,.35),0 4px 0 rgba(0,0,0,.35)}
+  .chips{top:338px;gap:7px}
+  .chip{font-weight:800;font-size:17px;padding:10px 11px;border-radius:9px;border:2px solid;background:rgba(15,12,20,.75);white-space:nowrap}
+  .chip.on{background:rgba(70,45,110,.85);color:#c9a5ff;border-color:#b98cff;box-shadow:0 0 16px rgba(170,120,255,.7)}
+  .pill{top:412px}
+  .pill span{display:inline-block;background:#3a1114;border:3px solid #e0434b;color:#fff;font-weight:800;font-size:38px;
+      padding:10px 30px;border-radius:40px;box-shadow:0 0 22px rgba(224,67,75,.35)}
+  .stamp{position:absolute;font-weight:900;color:#ff4d52;border:4px solid #ff4d52;border-radius:10px;padding:6px 14px;
+      background:rgba(60,10,14,.55);box-shadow:0 0 0 3px rgba(20,5,8,.6),0 0 18px rgba(255,60,70,.35);letter-spacing:1px}
+  .s1{left:40px;top:612px;font-size:34px;transform:rotate(-13deg)}
+  .s2{right:58px;top:665px;font-size:38px;transform:rotate(9deg)}
+  .label{top:690px}
+  .label span{display:inline-block;font-weight:900;font-size:62px;color:#c9a5ff;background:#221833;border:5px solid #b98cff;
+      border-radius:26px;padding:8px 30px 10px;box-shadow:0 0 30px rgba(170,120,255,.75),inset 0 0 14px rgba(170,120,255,.35)}
+</style>
+</head>
+<body>
+<div class="frame">
+<svg width="720" height="1280" viewBox="0 0 720 1280" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0e0c13"/><stop offset=".55" stop-color="#16121e"/><stop offset="1" stop-color="#1c1626"/>
+    </linearGradient>
+    <linearGradient id="cone" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b68cff" stop-opacity="0"/>
+      <stop offset=".55" stop-color="#9a74e8" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#9a74e8" stop-opacity=".05"/>
+    </linearGradient>
+    <radialGradient id="pool" cx="360" cy="840" r="330" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#9c7ae6" stop-opacity=".38"/><stop offset="1" stop-color="#9c7ae6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vig" cx=".5" cy=".55" r=".75">
+      <stop offset=".6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".6"/>
+    </radialGradient>
+    <clipPath id="faceClip">
+      <path d="M212 900 C212 828 282 798 360 798 C438 798 508 828 508 900 L503 1040 C493 1112 430 1166 360 1170 C290 1166 227 1112 217 1040 Z"/>
+    </clipPath>
+    <filter id="soft"><feGaussianBlur stdDeviation="3"/></filter>
+  </defs>
+  <rect width="720" height="1280" fill="url(#bg)"/>
+
+  <!-- empty city: faint buildings with dead windows -->
+  <g opacity=".55">
+    <path d="M0 860 V520 h90 v-40 h70 v380 Z" fill="#1d1a26"/>
+    <path d="M150 860 V600 h110 v260 Z" fill="#1a1722"/>
+    <path d="M470 860 V560 h100 v-60 h50 v360 Z" fill="#1d1a26"/>
+    <path d="M610 860 V470 h110 v390 Z" fill="#1a1722"/>
+    <g fill="#26222f">
+      <rect x="18" y="540" width="22" height="30"/><rect x="54" y="540" width="22" height="30"/><rect x="18" y="600" width="22" height="30"/>
+      <rect x="110" y="500" width="22" height="30"/><rect x="110" y="560" width="22" height="30"/><rect x="54" y="660" width="22" height="30"/>
+      <rect x="170" y="620" width="26" height="34"/><rect x="214" y="620" width="26" height="34"/><rect x="170" y="680" width="26" height="34"/>
+      <rect x="490" y="580" width="24" height="32"/><rect x="530" y="580" width="24" height="32"/><rect x="530" y="640" width="24" height="32"/>
+      <rect x="630" y="490" width="26" height="34"/><rect x="674" y="490" width="26" height="34"/><rect x="630" y="550" width="26" height="34"/>
+      <rect x="674" y="610" width="26" height="34"/><rect x="630" y="670" width="26" height="34"/>
+    </g>
+    <!-- one broken window glowing faint -->
+    <rect x="674" y="550" width="26" height="34" fill="#3a2f4a"/>
+  </g>
+  <!-- abandoned cars row -->
+  <g fill="#211d2b" stroke="#2c2738" stroke-width="2" opacity=".9">
+    <path d="M-10 900 h40 l26 -34 h110 l34 34 h40 v46 h-250 Z"/>
+    <path d="M470 905 h36 l24 -30 h100 l30 30 h70 v42 h-260 Z"/>
+  </g>
+  <g fill="#15121b"><circle cx="40" cy="948" r="20"/><circle cx="190" cy="948" r="20"/><circle cx="520" cy="948" r="20"/><circle cx="660" cy="948" r="20"/></g>
+  <!-- light cone from above onto the man -->
+  <path d="M300 300 L420 300 L640 1000 L80 1000 Z" fill="url(#cone)"/>
+  <rect width="720" height="1280" fill="url(#pool)"/>
+
+  <!-- dust -->
+  <g fill="#cdb8ff">
+    <circle cx="250" cy="560" r="2" opacity=".6"/><circle cx="420" cy="610" r="1.6" opacity=".7"/><circle cx="330" cy="500" r="1.4" opacity=".5"/>
+    <circle cx="470" cy="760" r="2.2" opacity=".5"/><circle cx="200" cy="820" r="1.8" opacity=".5"/><circle cx="560" cy="540" r="1.4" opacity=".4"/>
+    <circle cx="130" cy="470" r="1.2" opacity=".4"/><circle cx="600" cy="820" r="1.8" opacity=".4"/><circle cx="380" cy="450" r="1.2" opacity=".6"/>
+  </g>
+  <g fill="#fff" opacity=".35">
+    <circle cx="60" cy="60" r="1.2"/><circle cx="200" cy="30" r="1"/><circle cx="640" cy="50" r="1.3"/><circle cx="520" cy="20" r="1"/><circle cx="690" cy="160" r="1"/><circle cx="30" cy="250" r="1"/>
+  </g>
+
+  <!-- ===== character ===== -->
+  <g stroke="#1b1420" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- hoodie -->
+    <path d="M110 1290 C120 1212 220 1178 360 1178 C500 1178 600 1212 610 1290 Z" fill="#3a4658"/>
+    <path d="M250 1186 C280 1240 440 1240 470 1186" fill="#2f3a4a"/>
+    <path d="M325 1225 v40 M395 1225 v40" stroke="#c9ccd4" stroke-width="4"/>
+    <!-- neck -->
+    <path d="M318 1120 L318 1200 Q360 1220 402 1200 L402 1120 Z" fill="#c29c76"/>
+    <!-- ears -->
+    <ellipse cx="208" cy="1015" rx="22" ry="34" fill="#d3ad85"/>
+    <ellipse cx="512" cy="1015" rx="22" ry="34" fill="#d3ad85"/>
+    <!-- face -->
+    <path d="M212 900 C212 828 282 798 360 798 C438 798 508 828 508 900 L503 1040 C493 1112 430 1166 360 1170 C290 1166 227 1112 217 1040 Z" fill="#dab58c"/>
+  </g>
+  <!-- face shading, stubble, dirt (clipped, no stroke) -->
+  <g clip-path="url(#faceClip)">
+    <path d="M360 790 C420 880 470 980 430 1180 L520 1180 L520 790 Z" fill="#000" opacity=".12"/>
+    <ellipse cx="260" cy="1065" rx="26" ry="14" fill="#c77b6a" opacity=".25" filter="url(#soft)"/>
+  </g>
+  <!-- hair: messy, uncut -->
+  <path d="M198 950 C176 840 248 760 362 756 C478 760 546 836 522 950 L506 902 L488 930 L470 880 L444 912 L418 872 L392 906 L364 866 L336 904 L308 872 L282 910 L256 878 L234 924 L218 896 Z"
+        fill="#4a3427" stroke="#1b1420" stroke-width="5" stroke-linejoin="round"/>
+  <g fill="#4a3427" stroke="#1b1420" stroke-width="5" stroke-linejoin="round">
+    <path d="M300 768 L290 730 L330 760 Z"/><path d="M360 758 L372 718 L392 762 Z"/><path d="M430 772 L456 742 L452 788 Z"/>
+  </g>
+  <g stroke="#7a5a45" stroke-width="5" fill="none" stroke-linecap="round" opacity=".8">
+    <path d="M280 800 q-20 40 -26 70"/><path d="M340 786 q-10 40 -12 70"/><path d="M405 790 q6 40 2 70"/><path d="M460 808 q16 36 18 66"/>
+  </g>
+  <!-- brows: worried -->
+  <g stroke="#2a1c16" stroke-width="12" stroke-linecap="round" fill="none">
+    <path d="M252 948 Q290 930 326 926"/>
+    <path d="M394 926 Q430 930 468 948"/>
+  </g>
+  <!-- eyes looking sideways -->
+  <g stroke="#1b1420" stroke-width="5">
+    <ellipse cx="290" cy="985" rx="40" ry="27" fill="#f4f1ea"/>
+    <ellipse cx="430" cy="985" rx="40" ry="27" fill="#f4f1ea"/>
+  </g>
+  <circle cx="306" cy="987" r="17" fill="#2a1c16"/><circle cx="446" cy="987" r="17" fill="#2a1c16"/>
+  <circle cx="312" cy="980" r="5" fill="#fff"/><circle cx="452" cy="980" r="5" fill="#fff"/>
+  <!-- tired bags -->
+  <g stroke="#8a6448" stroke-width="3.5" fill="none" stroke-linecap="round" opacity=".8">
+    <path d="M262 1024 q28 10 56 0"/><path d="M402 1024 q28 10 56 0"/>
+  </g>
+  <!-- nose -->
+  <path d="M362 1000 Q350 1052 374 1058" stroke="#8a6448" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+  <!-- mouth: slightly open, uneasy -->
+  <path d="M332 1106 Q360 1096 388 1106 Q360 1114 332 1106 Z" fill="#3a1f1c" stroke="#1b1420" stroke-width="4" stroke-linejoin="round"/>
+  <!-- plaster on cheek -->
+  <g transform="rotate(-18 448 1062)">
+    <rect x="422" y="1053" width="52" height="18" rx="6" fill="#ecd4ad" stroke="#1b1420" stroke-width="3.5"/>
+    <rect x="440" y="1053" width="16" height="18" fill="#d6b88d" stroke="#1b1420" stroke-width="2"/>
+  </g>
+  <!-- purple rim light on hair from the cone -->
+  <path d="M226 860 C250 790 310 764 362 762 C414 764 470 790 494 860" stroke="#b892ff" stroke-width="4" fill="none" opacity=".45" stroke-linecap="round"/>
+
+  <rect width="720" height="1280" fill="url(#vig)"/>
+</svg>
+
+<div class="abs ribbon"><span>ОДИН ЧЕЛОВЕК НА ЗЕМЛЕ</span></div>
+<div class="abs title">СЕРИЯ 1</div>
+<div class="abs chips">
+  <span class="chip on">ДЕНЬ 1</span>
+  <span class="chip" style="color:#c2843f;border-color:#8a5a2a">ДЕНЬ 7</span>
+  <span class="chip" style="color:#8d8a96;border-color:#5a5764">ДЕНЬ 30</span>
+  <span class="chip" style="color:#4f9ad8;border-color:#2f6a9e">ДЕНЬ 100</span>
+  <span class="chip" style="color:#c9a53c;border-color:#8c7326">ДЕНЬ 365</span>
+  <span class="chip" style="color:#d6d3dc;border-color:#a8a5b0">???</span>
+</div>
+<div class="abs pill"><span>ВСЕ ИСЧЕЗЛИ</span></div>
+<div class="stamp s1">ЛЮДЕЙ: 0</div>
+<div class="stamp s2">SOS</div>
+<div class="abs label"><span>ДЕНЬ 1</span></div>
+</div>
+</body>
+</html>
