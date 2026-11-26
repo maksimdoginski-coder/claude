@@ -6,53 +6,57 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@700;800;900&display=swap" rel="stylesheet">
 <style>
   html,body{margin:0;padding:0;background:#000}
-  .frame{position:relative;width:720px;height:1280px;overflow:hidden;font-family:Roboto,sans-serif;background:#060b18}
+  .frame{position:relative;width:720px;height:1280px;overflow:hidden;font-family:Roboto,sans-serif;background:#070d1e}
   svg{position:absolute;inset:0}
   .abs{position:absolute;left:0;right:0;display:flex;justify-content:center;align-items:center}
-  .kicker{top:74px;gap:16px;color:#ff9a3c;font-weight:900;font-size:29px;letter-spacing:3px}
-  .kicker i{display:block;width:54px;height:3px;background:#ff9a3c;border-radius:2px;opacity:.8}
-  .title{top:118px;font-weight:900;font-size:156px;line-height:1;color:#fff;letter-spacing:-2px;
-     text-shadow:0 0 26px rgba(90,150,255,.55),0 0 70px rgba(60,120,255,.35),0 5px 0 rgba(0,0,0,.4)}
-  .title b{color:#ff9a3c;margin-left:22px;text-shadow:0 0 24px rgba(255,140,40,.7),0 0 60px rgba(255,120,30,.4),0 5px 0 rgba(0,0,0,.4)}
-  .counter{top:304px}
-  .counter div{display:flex;flex-direction:column;align-items:center;gap:2px;background:rgba(10,20,42,.85);border:2px solid #2c4a80;
-     border-radius:18px;padding:12px 30px 10px;box-shadow:0 0 24px rgba(50,110,255,.25)}
-  .counter small{color:#8fa6cf;font-weight:800;font-size:20px;letter-spacing:2px}
-  .counter p{margin:0;display:flex;align-items:center;gap:16px;font-weight:900}
-  .counter s{color:#ff5a5f;font-size:38px;text-decoration-thickness:5px}
-  .counter em{font-style:normal;color:#7f92b5;font-size:34px}
-  .counter b{color:#ff9a3c;font-size:60px;text-shadow:0 0 18px rgba(255,140,40,.8)}
-  .hud{position:absolute;left:34px;top:452px;font-weight:900;line-height:1.25;font-size:24px;color:#fff}
-  .hud span{color:#ff9a3c;font-size:19px}
-  .cap{top:1095px;gap:20px;font-weight:900;font-size:82px;color:#fff;
-     -webkit-text-stroke:9px #000;paint-order:stroke fill;text-shadow:0 6px 14px rgba(0,0,0,.6)}
-  .cap span:last-child{color:#f1e4c4}
+  /* series title */
+  .big{top:150px;font-weight:900;font-size:190px;line-height:1;color:#ff9a3c;letter-spacing:-2px;
+     text-shadow:0 0 24px rgba(255,150,50,.75),0 0 70px rgba(255,120,30,.45),0 5px 0 rgba(0,0,0,.35)}
+  .sub{top:338px;font-weight:900;font-size:60px;color:#fff;letter-spacing:.5px;text-shadow:0 0 20px rgba(120,170,255,.45),0 4px 0 rgba(0,0,0,.4)}
+  .ep{top:420px}
+  .ep span{background:#d9343c;color:#fff;font-weight:900;font-size:30px;letter-spacing:2px;padding:6px 18px;border-radius:7px;box-shadow:0 4px 14px rgba(0,0,0,.45)}
+  .q{top:486px}
+  .q span{font-weight:900;font-size:36px;color:#fff;background:rgba(8,14,32,.85);border:3px solid #ff9a3c;border-radius:40px;padding:9px 28px;
+     box-shadow:0 0 20px rgba(255,140,40,.35)}
+  .q b{color:#ff8a3a}
+  .chip{position:absolute;font-weight:900;font-size:22px;padding:6px 12px;border-radius:9px;background:rgba(8,14,32,.85);border:2px solid}
+  .c1{left:46px;top:600px;color:#8fb4ff;border-color:#4a72c8}
+  .c2{right:46px;top:600px;color:#ff6a6f;border-color:#b9434a}
+  .old{top:640px}
+  .old span{font-weight:900;font-size:26px;color:#ff6a6f;background:rgba(40,10,16,.85);border:2px solid #b9434a;border-radius:9px;padding:4px 12px;
+     text-decoration:line-through;text-decoration-thickness:4px;transform:rotate(-3deg)}
+  .tag{top:688px}
+  .tag span{font-weight:900;font-size:56px;color:#bfe0ff;background:#0d1d3d;border:4px solid #6fb2ff;border-radius:20px;padding:4px 28px 6px;
+     box-shadow:0 0 28px rgba(90,160,255,.75),inset 0 0 12px rgba(90,160,255,.35)}
 </style>
 </head>
 <body>
 <div class="frame">
 <svg width="720" height="1280" viewBox="0 0 720 1280" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <radialGradient id="glow" cx="360" cy="820" r="560" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#1f3f78"/><stop offset=".45" stop-color="#11244a"/><stop offset="1" stop-color="#060b18"/>
+    <radialGradient id="glow" cx="360" cy="860" r="620" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2a56a8"/><stop offset=".4" stop-color="#132a5a"/><stop offset="1" stop-color="#060b1a"/>
     </radialGradient>
-    <radialGradient id="vig" cx=".5" cy=".55" r=".75">
-      <stop offset=".65" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".55"/>
+    <radialGradient id="rayfade" cx="360" cy="860" r="700" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="rm"><rect width="720" height="1280" fill="url(#rayfade)"/></mask>
+    <radialGradient id="vig" cx=".5" cy=".5" r=".75">
+      <stop offset=".6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".6"/>
     </radialGradient>
     <clipPath id="face"><ellipse cx="360" cy="870" rx="158" ry="150"/></clipPath>
   </defs>
   <rect width="720" height="1280" fill="url(#glow)"/>
-  <!-- planet arc: Earth horizon behind -->
-  <path d="M-120 1180 Q360 900 840 1180 V1300 H-120 Z" fill="#0d1c3a" opacity=".9"/>
-  <path d="M-120 1180 Q360 900 840 1180" fill="none" stroke="#3f7bff" stroke-width="3" opacity=".45"/>
-  <!-- stars -->
-  <g fill="#cfe0ff">
-    <circle cx="60" cy="40" r="1.4" opacity=".6"/><circle cx="180" cy="420" r="1.2" opacity=".5"/><circle cx="640" cy="60" r="1.5" opacity=".7"/>
-    <circle cx="520" cy="470" r="1.1" opacity=".5"/><circle cx="680" cy="250" r="1.2" opacity=".6"/><circle cx="40" cy="300" r="1" opacity=".5"/>
-    <circle cx="110" cy="560" r="1.6" opacity=".4"/><circle cx="620" cy="560" r="1.3" opacity=".5"/><circle cx="300" cy="30" r="1" opacity=".5"/>
-    <circle cx="660" cy="700" r="1.2" opacity=".4"/><circle cx="70" cy="760" r="1.2" opacity=".4"/>
+  <path d="M360 860 L1860 860 L1847 1056 Z M360 860 L1809 1248 L1746 1434 Z M360 860 L1659 1610 L1550 1773 Z M360 860 L1421 1921 L1273 2050 Z M360 860 L1110 2159 L934 2246 Z M360 860 L748 2309 L556 2347 Z M360 860 L360 2360 L164 2347 Z M360 860 L-28 2309 L-214 2246 Z M360 860 L-390 2159 L-553 2050 Z M360 860 L-701 1921 L-830 1773 Z M360 860 L-939 1610 L-1026 1434 Z M360 860 L-1089 1248 L-1127 1056 Z M360 860 L-1140 860 L-1127 664 Z M360 860 L-1089 472 L-1026 286 Z M360 860 L-939 110 L-830 -53 Z M360 860 L-701 -201 L-553 -330 Z M360 860 L-390 -439 L-214 -526 Z M360 860 L-28 -589 L164 -627 Z M360 860 L360 -640 L556 -627 Z M360 860 L748 -589 L934 -526 Z M360 860 L1110 -439 L1273 -330 Z M360 860 L1421 -201 L1550 -53 Z M360 860 L1659 110 L1746 286 Z M360 860 L1809 472 L1847 664 Z" fill="#7fb0ff" opacity=".09" mask="url(#rm)"/>
+  <!-- planet horizon -->
+  <path d="M-160 1210 Q360 960 880 1210 V1300 H-160 Z" fill="#0b1836"/>
+  <path d="M-160 1210 Q360 960 880 1210" fill="none" stroke="#5f9cff" stroke-width="3" opacity=".55"/>
+  <g fill="#d6e4ff">
+    <circle cx="60" cy="40" r="1.4" opacity=".6"/><circle cx="160" cy="560" r="1.2" opacity=".5"/><circle cx="650" cy="90" r="1.5" opacity=".7"/>
+    <circle cx="560" cy="560" r="1.1" opacity=".5"/><circle cx="690" cy="330" r="1.2" opacity=".6"/><circle cx="34" cy="380" r="1" opacity=".5"/>
+    <circle cx="90" cy="760" r="1.6" opacity=".4"/><circle cx="640" cy="760" r="1.3" opacity=".5"/><circle cx="300" cy="120" r="1" opacity=".5"/>
   </g>
-
+  <g transform="translate(0 150)">
   <g stroke="#140c08" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
     <!-- hoodie -->
     <path d="M120 1290 C125 1120 230 1040 360 1040 C490 1040 595 1120 600 1290 Z" fill="#2f5c9c"/>
@@ -95,13 +99,18 @@
   <g stroke="#e8ecf3" stroke-width="6" stroke-linecap="round"><path d="M322 1100 V1200"/><path d="M398 1100 V1200"/></g>
   <circle cx="322" cy="1204" r="7" fill="#e8ecf3"/><circle cx="398" cy="1204" r="7" fill="#e8ecf3"/>
 
+  </g>
   <rect width="720" height="1280" fill="url(#vig)"/>
 </svg>
 
-<div class="abs kicker"><i></i>ОДИН ЧЕЛОВЕК НА ЗЕМЛЕ<i></i></div>
-<div class="abs title">СЕРИЯ<b>1</b></div>
-<div class="abs counter"><div><small>ЛЮДЕЙ НА ЗЕМЛЕ</small><p><s>8 000 000 000</s><em>→</em><b>1</b></p></div></div>
-<div class="abs cap"><span>ГДЕ</span><span>ВСЕ?!</span></div>
+<div class="abs big">ОДИН</div>
+<div class="abs sub">ЧЕЛОВЕК НА ЗЕМЛЕ</div>
+<div class="abs ep"><span>СЕРИЯ 1</span></div>
+<div class="abs q"><span>СОН ИЛИ <b>РЕАЛЬНОСТЬ</b>?</span></div>
+<div class="chip c1">ДЕНЬ 1</div>
+<div class="chip c2">СВЯЗИ НЕТ</div>
+<div class="abs old"><span>8 000 000 000</span></div>
+<div class="abs tag"><span>ЛЮДЕЙ: 1</span></div>
 </div>
 </body>
 </html>
